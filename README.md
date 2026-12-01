@@ -6,9 +6,9 @@
   <a href="https://buymeacoffee.com/cs_marshall"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee"></a>
 </p>
 
-Printable parts that let two filament spools roll freely on bearings inside a Creality Space Pi X4 dryer: two stands, two 608-bearing wedges, a clip-on pulley core and three soft petals per roller. It adapts the "SPACE PI - FREE ROLL MOD" by Alberto Maciel (see [NOTICE.md](NOTICE.md)) and adds a clip-on pulley with soft petals that grip spool bores of about 50 to 60 mm.
+Printable parts that let two filament spools roll freely on bearings inside a Creality Space Pi X4 dryer: two stands, two 608-bearing wedges, a clip-on pulley core and three soft petals per roller. It adapts the "SPACE PI - FREE ROLL MOD" by Alberto Maciel (see [NOTICE.md](NOTICE.md)) and adds a clip-on pulley with soft petals intended to grip spool bores of about 50 to 60 mm.
 
-Built and installed on one printer and one dryer; long-term wear is still open (see Status). NOT FOR RESALE.
+Built and installed on one printer and one dryer; the current petals take a compression set under load in the dryer (see Status). NOT FOR RESALE.
 
 <p>
   <a href="photos/01_two_spools_loaded.jpg"><img src="photos/01_two_spools_loaded.jpg" width="49%" alt="Two spools loaded on the rollers in a Space Pi X4, with the grey core and red petals visible between them"></a>
@@ -102,9 +102,11 @@ Nozzle: 0.4 mm hardened steel. Print the stands flat. Other materials are untest
 
 Seen on a print (one printer, 0.20 mm coupons): the 608 presses in flush by hand, the wedge stub is a good fit, the 4.05 mm foot hole is slightly tight but works, the dovetail slots slide and hold, and the wedge seats, locks and lifts out of the groove coupon.
 
-Seen installed (one Space Pi X4): the stands stay flat and do not rub the spool, the whole stack spins freely with a spool loaded, the lid closes over a 200 mm spool, and the petals grip the spool bore.
+Seen installed (one Space Pi X4): the stands stay flat and do not rub the spool, the whole stack spins freely with a spool loaded, the lid closes over a 200 mm spool, and the petals gripped the spool bore when first installed (see the known problem below for what happened after a few days of heat).
 
-Not yet verified: long-term strength of the petal necks and wedge stub. The sizes above came from one printer and one filament; expect to adjust.
+Known problem ([#10](https://github.com/csmarshall/creality-spacepi-x4-roller/issues/10)): after a few days in the Space Pi X4 dryer at about 50 to 55 °C, the ABS soft ribbed petals under the spool (the ones carrying its weight) took a permanent compression set and the spool became loose on the core. The petals that were not carrying load were fine, and nothing cracked. The likely cause is that the petals are the only load path for the spool's weight. A redesigned petal is in progress in #10; until then, do not rely on the current petals to hold a spool long-term in a heated dryer.
+
+Not yet verified: long-term strength of the wedge stub. The sizes above came from one printer and one filament; expect to adjust.
 
 ## Rebuild
 
